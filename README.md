@@ -39,7 +39,7 @@ These servers use the [Model Context Protocol](https://modelcontextprotocol.io/)
 
 My doctoral research in Data Science (Data.D) at the University of East London focuses on the sustainability of large and small language models. I contributed to the [Software Carbon Intensity standard (ISO/IEC 21031:2024)](https://greensoftware.foundation/standards/sci/) through the Green Software Foundation, where I served as [Steering Committee Vice-Chair](https://greensoftware.foundation/articles/green-software-foundation-announces-new-leadership-appointments-sanjay-podder-tak/).
 
-🎙️ I co-host [Securing the Realm](https://securing.quest/) with Josh McDonald. It's a podcast about AI security, governance and development, with a tabletop roleplaying theme. I'm an OpenUK Ambassador, lead the [OpenUK Data Centre Advisory Group](https://openuk.uk/datacentregroup/), and was named in the [OpenUK New Year's Honours 2025/26](https://openuk.uk/honours/).
+🎙️ I co-host [Securing the Realm](https://securing.quest/) with Josh McDonald. It's a podcast about AI security, governance and development, with a tabletop roleplaying theme. I'm an OpenUK Ambassador, lead the [OpenUK Data Centre Advisory Group](https://openuk.uk/datacentregroup/), and was named in the [OpenUK New Year's Honours 2025/26](https://openuk.uk/honours/). The Global AI Community recognised my work with the Seattle chapter by naming me [Organizer of the Week](https://globalai.community/awards/organizer-of-the-week/2026-W48) for the week of 23 November 2026.
 
 #### Selected writing
 
